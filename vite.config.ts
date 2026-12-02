@@ -7,6 +7,7 @@ import { defineConfig } from 'vite';
 export default defineConfig(() => {
   const rootDir = import.meta.dirname;
   return {
+    base: './', // 👈 加上這一行，讓打包後的資源自動抓相對路徑
     plugins: [
       react(),
       tailwindcss(),
